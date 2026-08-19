@@ -1,0 +1,13 @@
+{
+  "name": "ews-cloud-logger",
+  "version": "1.0.0",
+  "description": "Background worker 24 jam untuk EWS Musi River",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "mqtt": "^5.10.1"
+  }
+}
